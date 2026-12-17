@@ -1,14 +1,12 @@
 {
-    "version":  "1.0.1",
-    "versionCode":  2,
-    "apkUrl":  "https://github.com/amit222221/sikroyal-updates/releases/download/v1.0.1/sikroyal-v1.0.1.apk",
-    "sha256":  "281f825fece85389e9805cef4e9794134eb8751bcc9a7f8e9a6eaf5671dcf8a0",
+    "version":  "1.0.2",
+    "versionCode":  3,
+    "apkUrl":  "https://github.com/amit222221/sikroyal-updates/releases/download/v1.0.2/sikroyal-v1.0.2.apk",
+    "sha256":  "1a04584fc69a9c7402b20e2c83fe1893bfbe8541cd76f78aeaa61a15f2bd2e92",
     "changelog":  [
-                      "3 new cards: Ironguard, Glimmerbats, Spark Bolt",
-                      "8-card decks",
-                      "Bigger units on the battlefield",
-                      "Smooth card dragging (no more lag)",
-                      "New look for menus and the battle screen"
+                      "3D models in battle: every unit and tower is a real 3D model",
+                      "New sculpted King and Princess towers",
+                      "Bigger units, team colours on the models"
                   ],
     "minimumSupportedVersion":  1,
     "releaseDate":  "2026-12-17"
