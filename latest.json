@@ -1,13 +1,12 @@
 {
-    "version":  "1.0.2",
-    "versionCode":  3,
-    "apkUrl":  "https://github.com/amit222221/sikroyal-updates/releases/download/v1.0.2/sikroyal-v1.0.2.apk",
-    "sha256":  "1a04584fc69a9c7402b20e2c83fe1893bfbe8541cd76f78aeaa61a15f2bd2e92",
+    "version":  "1.0.3",
+    "versionCode":  4,
+    "apkUrl":  "https://github.com/amit222221/sikroyal-updates/releases/download/v1.0.3/sikroyal-v1.0.3.apk",
+    "sha256":  "ec22dc99aa8ac2714fb5d0e53199f46a689bef1018aed3b6d57913eecd63d066",
     "changelog":  [
-                      "3D models in battle: every unit and tower is a real 3D model",
-                      "New sculpted King and Princess towers",
-                      "Bigger units, team colours on the models"
+                      "Play a friend: get a 4-digit code, your friend joins - iPhone and Android together",
+                      "Online server built in, no setup needed"
                   ],
     "minimumSupportedVersion":  1,
-    "releaseDate":  "2026-12-17"
+    "releaseDate":  "2026-12-18"
 }
